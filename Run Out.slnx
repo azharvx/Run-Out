@@ -1,5 +1,7 @@
 ﻿<Solution>
-  <Project Path="UnityWakatime.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="UnityWakatime.csproj" />
+  <Project Path="ALP8310_ControllerGlobal.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="ALP8310_ControllerGlobal.csproj" />
 </Solution>
